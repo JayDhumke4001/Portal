@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>About — College Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">College<span>Portal</span></a>
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html" class="active">About</a>
+                <a href="index.html#programs">Programs</a>
+                <a href="index.html#contact">Contact</a>
+            </nav>
+            <a class="cta" href="index.html#programs">Programs</a>
+            <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </header>
+
+    <main class="container about-page">
+        <section class="about-hero">
+            <h1>About Our College</h1>
+            <p>Committed to excellence in teaching, research, and student success.</p>
+        </section>
+
+        <section class="mission">
+            <div class="grid-2">
+                <div>
+                    <h2>Our Mission</h2>
+                    <p>To empower students with knowledge, skills, and values that prepare them for meaningful careers and civic life.</p>
+                </div>
+                <div>
+                    <h2>Our Vision</h2>
+                    <p>To be a leading institution recognized for innovation, inclusive learning, and community engagement.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container staff">
+            <h2>Leadership</h2>
+            <div class="card-grid">
+                <article class="card small">
+                    <h3>Dr. A. Smith</h3>
+                    <p>President</p>
+                </article>
+                <article class="card small">
+                    <h3>Prof. J. Lee</h3>
+                    <p>Dean of Academics</p>
+                </article>
+                <article class="card small">
+                    <h3>Ms. R. Patel</h3>
+                    <p>Admissions Director</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>CollegePortal</strong>
+                <p>Reach us at contact@college.edu</p>
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="#">Careers</a>
+                <a href="#">Support</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <small>© 2025 CollegePortal — All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script>
+    document.querySelector('.mobile-toggle').addEventListener('click', () => {
+        document.querySelector('.main-nav').classList.toggle('open');
+    });
+    </script>
+</body>
+</html>

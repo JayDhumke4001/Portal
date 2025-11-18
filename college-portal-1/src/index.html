@@ -1,0 +1,92 @@
+// ...existing code...
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Information Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">College<span>Portal</span></a>
+            <nav class="main-nav">
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="#programs">Programs</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <a class="cta" href="about.html">Learn More</a>
+            <button class="mobile-toggle" aria-label="Toggle menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Welcome to Our College</h1>
+                <p>Explore programs, admissions, campus life, and support services — all in one place.</p>
+                <div class="hero-cta">
+                    <a class="btn btn-primary" href="about.html">Get Started</a>
+                    <a class="btn btn-outline" href="#programs">View Programs</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="programs" class="container cards">
+            <h2>Popular Programs</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <h3>Computer Science</h3>
+                    <p>Strong focus on software, AI, and practical projects.</p>
+                    <a class="small-link" href="about.html">Learn more →</a>
+                </article>
+                <article class="card">
+                    <h3>Business Administration</h3>
+                    <p>Leadership, entrepreneurship, and real-world casework.</p>
+                    <a class="small-link" href="about.html">Learn more →</a>
+                </article>
+                <article class="card">
+                    <h3>Design & Media</h3>
+                    <p>Creative studios, portfolio development, and internships.</p>
+                    <a class="small-link" href="about.html">Learn more →</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="container info-strip">
+            <div class="info">
+                <h3>Admissions Open</h3>
+                <p>Apply now for the upcoming semester. Financial aid and scholarships available.</p>
+            </div>
+            <a class="btn btn-primary" href="about.html">Apply Now</a>
+        </section>
+    </main>
+
+    <footer id="contact" class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>CollegePortal</strong>
+                <p>123 Campus Drive · City · State</p>
+            </div>
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="#">Privacy</a>
+                <a href="#">Help</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <small>© 2025 CollegePortal — All rights reserved.</small>
+        </div>
+    </footer>
+
+    <script>
+    // simple mobile nav toggle
+    const toggle = document.querySelector('.mobile-toggle');
+    const nav = document.querySelector('.main-nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+    </script>
+</body>
+</html>
